@@ -58,4 +58,9 @@ public class PersonController {
     public String countByGender(){
         return personService.countByGender();
     }
+
+    p{
+        color:"white";
+    }
 }
+
